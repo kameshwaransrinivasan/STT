@@ -1,0 +1,37 @@
+{
+  "version": "0.1.0",
+  "confidence": {
+    "confirmation_threshold": 0.65,
+    "note": "Threshold is a policy placeholder. Do not pass a value unless the ASR integration supplies a meaningful confidence score."
+  },
+  "phrase_rules": [
+    {
+      "id": "ctx_spide_assistant_greeting",
+      "pattern": "\\bhey\\s*,?\\s*spide\\b",
+      "replacement": "Hey, SPIDY",
+      "reason": "In this project test phrase, 'Hey Spide' addresses the SPIDY assistant",
+      "review_required": false
+    },
+    {
+      "id": "ctx_spy_assistant_greeting",
+      "pattern": "\\bhey\\s*,?\\s*spy\\b",
+      "replacement": "Hey, SPIDY",
+      "reason": "Only after 'Hey', treat 'spy' as the configured assistant name alias",
+      "review_required": false
+    },
+    {
+      "id": "ctx_reminder_remainder_set",
+      "pattern": "\\bremainder(?=\\s+set\\b)",
+      "replacement": "reminder",
+      "reason": "'remainder set' is a configured ASR confusion in reminder-command context",
+      "review_required": true
+    },
+    {
+      "id": "ctx_reminding_tomorrow",
+      "pattern": "\\breminding\\s+(tomorrow morning)\\b",
+      "replacement": "remind me \\1",
+      "reason": "Configured phrase-level correction for a reminder request; verify against original speech",
+      "review_required": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Hey Spidey OpenCrome. I am developing a personal AI assistant using Python. My laptop has NPDA RTX thirty fifty GPU and AGP RAM. I want Spidey to understand the tamil English and Tumglish commands correctly.

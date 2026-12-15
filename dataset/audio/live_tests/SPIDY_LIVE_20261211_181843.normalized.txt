@@ -1,0 +1,1 @@
+Hey SPIDY open Chrome. I am developing a personal A assistant using Python. My laptop has NVIDIA RTX 3050 GPU and 8 GB RAM. I want SPIDY to understand tamil English and Tanglish commands correctly. When I open when I say open room, SPIDY should understand the command and open the browser.

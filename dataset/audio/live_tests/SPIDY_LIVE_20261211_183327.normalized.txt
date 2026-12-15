@@ -1,0 +1,1 @@
+My laptop has a NVIDIA RTX 3050 GPU and 8 GB RAM. I am developing SPIDY using Python. SPIDY should understand tamil English and Tanglish. I want to build an accuracy accurate personal AI assistant. When I say open Chrome, the browser should open. When I say remind me tomorrow morning, SPIDY should create a reminder.

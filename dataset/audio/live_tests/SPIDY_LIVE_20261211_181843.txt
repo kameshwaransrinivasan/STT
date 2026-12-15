@@ -1,0 +1,1 @@
+Hey Spidey open Chrome. I am developing a personal A assistant using Python. My laptop has NVIDIA RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tanglish commands correctly. When I open when I say open room, Spidey should understand the command and open the browser.

@@ -1,0 +1,1 @@
+My laptop has a NVIDIA RTX thirty fifty GPU and AGP RAM. I am developing Spidey using Python. Spidey should understand tamil English and Tanglish. I want to build an accuracy accurate personal AI assistant. When I say open Chrome, the browser should open. When I say remind me tomorrow morning, Spidey should create a reminder.

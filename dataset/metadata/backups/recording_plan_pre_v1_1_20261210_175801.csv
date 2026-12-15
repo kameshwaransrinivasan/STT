@@ -1,0 +1,91 @@
+﻿recording_id,category,prompt,expected_romanized,speech_rate,recording_environment,audio_file,reference_status
+TAM_001,tamil,Naan kaalaila seekiram ezhundhen.,Naan kaalaila seekiram ezhundhen.,normal,quiet_room,dataset/audio/tamil/TAM_001.wav,pending_audio_verification
+TAM_002,tamil,Innaiku veetla konjam velai irukku.,Innaiku veetla konjam velai irukku.,normal,quiet_room,dataset/audio/tamil/TAM_002.wav,pending_audio_verification
+TAM_003,tamil,Amma samayal pannitu irukkaanga.,Amma samayal pannitu irukkaanga.,normal,quiet_room,dataset/audio/tamil/TAM_003.wav,pending_audio_verification
+TAM_004,tamil,Nethu mazhai peinjadhunaala saalai romba eerama irundhuchu.,Nethu mazhai peinjadhunaala saalai romba eerama irundhuchu.,normal,quiet_room,dataset/audio/tamil/TAM_004.wav,pending_audio_verification
+TAM_005,tamil,Enakku indha paattu romba pidikkum.,Enakku indha paattu romba pidikkum.,normal,quiet_room,dataset/audio/tamil/TAM_005.wav,pending_audio_verification
+TAM_006,tamil,Saapadu ready aana udane enna koopidu.,Saapadu ready aana udane enna koopidu.,normal,quiet_room,dataset/audio/tamil/TAM_006.wav,pending_audio_verification
+TAM_007,tamil,Innaiku perundhu konjam thaamadhama vandhuchu.,Innaiku perundhu konjam thaamadhama vandhuchu.,normal,quiet_room,dataset/audio/tamil/TAM_007.wav,pending_audio_verification
+TAM_008,tamil,Naan kadaikku poi paal vaangittu varen.,Naan kadaikku poi paal vaangittu varen.,normal,quiet_room,dataset/audio/tamil/TAM_008.wav,pending_audio_verification
+TAM_009,tamil,Avanga innikku veetukku vara maattaanga.,Avanga innikku veetukku vara maattaanga.,normal,quiet_room,dataset/audio/tamil/TAM_009.wav,pending_audio_verification
+TAM_010,tamil,Konjam neram amaidhiya ukkaaralaam.,Konjam neram amaidhiya ukkaaralaam.,normal,quiet_room,dataset/audio/tamil/TAM_010.wav,pending_audio_verification
+TAM_011,tamil,Enakku indha velai mudikka innum arai mani neram venum.,Enakku indha velai mudikka innum arai mani neram venum.,normal,quiet_room,dataset/audio/tamil/TAM_011.wav,pending_audio_verification
+TAM_012,tamil,Naalaikku kaalaila seekirama kilambanum.,Naalaikku kaalaila seekirama kilambanum.,normal,quiet_room,dataset/audio/tamil/TAM_012.wav,pending_audio_verification
+TAM_013,tamil,Veliyila romba veyil adikkudhu.,Veliyila romba veyil adikkudhu.,normal,quiet_room,dataset/audio/tamil/TAM_013.wav,pending_audio_verification
+TAM_014,tamil,Thambi en pusthagatha eduthuttu poitaan.,Thambi en pusthagatha eduthuttu poitaan.,normal,quiet_room,dataset/audio/tamil/TAM_014.wav,pending_audio_verification
+TAM_015,tamil,Indha vazhiya pona seekirama seralaam.,Indha vazhiya pona seekirama seralaam.,normal,quiet_room,dataset/audio/tamil/TAM_015.wav,pending_audio_verification
+TAM_016,tamil,Kadhava moodittu vilakka anachidu.,Kadhava moodittu vilakka anachidu.,normal,quiet_room,dataset/audio/tamil/TAM_016.wav,pending_audio_verification
+TAM_017,tamil,Innum konjam thanni kondu vaa.,Innum konjam thanni kondu vaa.,normal,quiet_room,dataset/audio/tamil/TAM_017.wav,pending_audio_verification
+TAM_018,tamil,Avanga sonnadhai naan sariyaa purinjukkala.,Avanga sonnadhai naan sariyaa purinjukkala.,normal,quiet_room,dataset/audio/tamil/TAM_018.wav,pending_audio_verification
+TAM_019,tamil,Innaiku saayangaalam kadaikku pogalaam.,Innaiku saayangaalam kadaikku pogalaam.,normal,quiet_room,dataset/audio/tamil/TAM_019.wav,pending_audio_verification
+TAM_020,tamil,Indha velai mudinjadhum unakku solluren.,Indha velai mudinjadhum unakku solluren.,normal,quiet_room,dataset/audio/tamil/TAM_020.wav,pending_audio_verification
+TNG_001,tanglish,Naan tomorrow office-ku konjam late-ah varuven.,Naan tomorrow office-ku konjam late-ah varuven.,normal,quiet_room,dataset/audio/tanglish/TNG_001.wav,pending_audio_verification
+TNG_002,tanglish,"Innaiku evening meeting irukku, adha miss panna koodadhu.","Innaiku evening meeting irukku, adha miss panna koodadhu.",normal,quiet_room,dataset/audio/tanglish/TNG_002.wav,pending_audio_verification
+TNG_003,tanglish,"Laptop battery low-ah irukku, charger eduthu vaa.","Laptop battery low-ah irukku, charger eduthu vaa.",normal,quiet_room,dataset/audio/tanglish/TNG_003.wav,pending_audio_verification
+TNG_004,tanglish,Namma project-ku oru new folder create pannanum.,Namma project-ku oru new folder create pannanum.,normal,quiet_room,dataset/audio/tanglish/TNG_004.wav,pending_audio_verification
+TNG_005,tanglish,Indha file-a desktop-la save pannidu.,Indha file-a desktop-la save pannidu.,normal,quiet_room,dataset/audio/tanglish/TNG_005.wav,pending_audio_verification
+TNG_006,tanglish,"Yesterday naan code run panninen, aana error vandhuduchu.","Yesterday naan code run panninen, aana error vandhuduchu.",normal,quiet_room,dataset/audio/tanglish/TNG_006.wav,pending_audio_verification
+TNG_007,tanglish,"Internet connection slow-ah irukku, router restart pannalama?","Internet connection slow-ah irukku, router restart pannalama?",normal,quiet_room,dataset/audio/tanglish/TNG_007.wav,pending_audio_verification
+TNG_008,tanglish,Enakku Python script execute panna help venum.,Enakku Python script execute panna help venum.,normal,quiet_room,dataset/audio/tanglish/TNG_008.wav,pending_audio_verification
+TNG_009,tanglish,Meeting mudinja apram report share panren.,Meeting mudinja apram report share panren.,normal,quiet_room,dataset/audio/tanglish/TNG_009.wav,pending_audio_verification
+TNG_010,tanglish,"Phone silent mode-la irukku, call vandha sollu.","Phone silent mode-la irukku, call vandha sollu.",normal,quiet_room,dataset/audio/tanglish/TNG_010.wav,pending_audio_verification
+TNG_011,tanglish,Tomorrow morning eight AM-ku train irukku.,Tomorrow morning eight AM-ku train irukku.,normal,quiet_room,dataset/audio/tanglish/TNG_011.wav,pending_audio_verification
+TNG_012,tanglish,Indha document-a PDF format-la export pannu.,Indha document-a PDF format-la export pannu.,normal,quiet_room,dataset/audio/tanglish/TNG_012.wav,pending_audio_verification
+TNG_013,tanglish,"System update download aagudhu, konjam wait pannu.","System update download aagudhu, konjam wait pannu.",normal,quiet_room,dataset/audio/tanglish/TNG_013.wav,pending_audio_verification
+TNG_014,tanglish,"Naan headphones use panren, speaker volume kammi pannu.","Naan headphones use panren, speaker volume kammi pannu.",normal,quiet_room,dataset/audio/tanglish/TNG_014.wav,pending_audio_verification
+TNG_015,tanglish,Coffee kudichittu work continue pannalaam.,Coffee kudichittu work continue pannalaam.,normal,quiet_room,dataset/audio/tanglish/TNG_015.wav,pending_audio_verification
+TNG_016,tanglish,Indha model Tamil speech-a correct-ah recognise panudha nu test pannanum.,Indha model Tamil speech-a correct-ah recognise panudha nu test pannanum.,normal,quiet_room,dataset/audio/tanglish/TNG_016.wav,pending_audio_verification
+TNG_017,tanglish,Audio recording-a WAV format-la save pannu.,Audio recording-a WAV format-la save pannu.,normal,quiet_room,dataset/audio/tanglish/TNG_017.wav,pending_audio_verification
+TNG_018,tanglish,Background noise irundhaalum voice clear-ah capture aaganum.,Background noise irundhaalum voice clear-ah capture aaganum.,normal,quiet_room,dataset/audio/tanglish/TNG_018.wav,pending_audio_verification
+TNG_019,tanglish,"Naan file upload panniten, once verify pannidu.","Naan file upload panniten, once verify pannidu.",normal,quiet_room,dataset/audio/tanglish/TNG_019.wav,pending_audio_verification
+TNG_020,tanglish,Calendar-la Friday-ku appointment add pannu.,Calendar-la Friday-ku appointment add pannu.,normal,quiet_room,dataset/audio/tanglish/TNG_020.wav,pending_audio_verification
+TNG_021,tanglish,Enakku customer-ku polite-ah reply draft pannanum.,Enakku customer-ku polite-ah reply draft pannanum.,normal,quiet_room,dataset/audio/tanglish/TNG_021.wav,pending_audio_verification
+TNG_022,tanglish,Old backup-a delete panna munnadi confirm pannu.,Old backup-a delete panna munnadi confirm pannu.,normal,quiet_room,dataset/audio/tanglish/TNG_022.wav,pending_audio_verification
+TNG_023,tanglish,Project status update-a evening share panren.,Project status update-a evening share panren.,normal,quiet_room,dataset/audio/tanglish/TNG_023.wav,pending_audio_verification
+TNG_024,tanglish,"Network disconnect aachu, reconnect panni paaru.","Network disconnect aachu, reconnect panni paaru.",normal,quiet_room,dataset/audio/tanglish/TNG_024.wav,pending_audio_verification
+TNG_025,tanglish,Reminder time six PM-ku set panni kudu.,Reminder time six PM-ku set panni kudu.,normal,quiet_room,dataset/audio/tanglish/TNG_025.wav,pending_audio_verification
+ENG_001,english,I need to leave home before eight tomorrow.,I need to leave home before eight tomorrow.,normal,quiet_room,dataset/audio/english/ENG_001.wav,pending_audio_verification
+ENG_002,english,Please save the recording in the project folder.,Please save the recording in the project folder.,normal,quiet_room,dataset/audio/english/ENG_002.wav,pending_audio_verification
+ENG_003,english,The microphone sounds quieter than yesterday.,The microphone sounds quieter than yesterday.,normal,quiet_room,dataset/audio/english/ENG_003.wav,pending_audio_verification
+ENG_004,english,Open the latest report and read the summary.,Open the latest report and read the summary.,normal,quiet_room,dataset/audio/english/ENG_004.wav,pending_audio_verification
+ENG_005,english,The meeting starts in fifteen minutes.,The meeting starts in fifteen minutes.,normal,quiet_room,dataset/audio/english/ENG_005.wav,pending_audio_verification
+ENG_006,english,I have already uploaded the document.,I have already uploaded the document.,normal,quiet_room,dataset/audio/english/ENG_006.wav,pending_audio_verification
+ENG_007,english,Can you check whether the internet connection is working?,Can you check whether the internet connection is working?,normal,quiet_room,dataset/audio/english/ENG_007.wav,pending_audio_verification
+ENG_008,english,Please convert this audio file to mono.,Please convert this audio file to mono.,normal,quiet_room,dataset/audio/english/ENG_008.wav,pending_audio_verification
+ENG_009,english,The model should recognize Tamil and English in one sentence.,The model should recognize Tamil and English in one sentence.,normal,quiet_room,dataset/audio/english/ENG_009.wav,pending_audio_verification
+ENG_010,english,Do not delete the original recording.,Do not delete the original recording.,normal,quiet_room,dataset/audio/english/ENG_010.wav,pending_audio_verification
+ENG_011,english,I want to compare the processing time of both models.,I want to compare the processing time of both models.,normal,quiet_room,dataset/audio/english/ENG_011.wav,pending_audio_verification
+ENG_012,english,The backup finished successfully last night.,The backup finished successfully last night.,normal,quiet_room,dataset/audio/english/ENG_012.wav,pending_audio_verification
+ENG_013,english,Please remind me when the download is complete.,Please remind me when the download is complete.,normal,quiet_room,dataset/audio/english/ENG_013.wav,pending_audio_verification
+ENG_014,english,The application is running in the background.,The application is running in the background.,normal,quiet_room,dataset/audio/english/ENG_014.wav,pending_audio_verification
+ENG_015,english,We need to test the system without an internet connection.,We need to test the system without an internet connection.,normal,quiet_room,dataset/audio/english/ENG_015.wav,pending_audio_verification
+CMD_001,commands,"Spidy, volume fifty percent-ku set pannu.","Spidy, volume fifty percent-ku set pannu.",normal,quiet_room,dataset/audio/commands/CMD_001.wav,pending_audio_verification
+CMD_002,commands,"Spidy, screen brightness konjam kammi pannu.","Spidy, screen brightness konjam kammi pannu.",normal,quiet_room,dataset/audio/commands/CMD_002.wav,pending_audio_verification
+CMD_003,commands,"Spidy, innaiku en schedule sollu.","Spidy, innaiku en schedule sollu.",normal,quiet_room,dataset/audio/commands/CMD_003.wav,pending_audio_verification
+CMD_004,commands,"Spidy, tomorrow morning seven AM-ku reminder set pannu.","Spidy, tomorrow morning seven AM-ku reminder set pannu.",normal,quiet_room,dataset/audio/commands/CMD_004.wav,pending_audio_verification
+CMD_005,commands,"Spidy, downloads folder open pannu.","Spidy, downloads folder open pannu.",normal,quiet_room,dataset/audio/commands/CMD_005.wav,pending_audio_verification
+CMD_006,commands,"Spidy, latest project status sollu.","Spidy, latest project status sollu.",normal,quiet_room,dataset/audio/commands/CMD_006.wav,pending_audio_verification
+CMD_007,commands,"Spidy, indha sentence-a English-ku translate pannu.","Spidy, indha sentence-a English-ku translate pannu.",normal,quiet_room,dataset/audio/commands/CMD_007.wav,pending_audio_verification
+CMD_008,commands,"Spidy, internet-la latest Tamil STT models search pannu.","Spidy, internet-la latest Tamil STT models search pannu.",normal,quiet_room,dataset/audio/commands/CMD_008.wav,pending_audio_verification
+CMD_009,commands,"Spidy, indha audio file duration check pannu.","Spidy, indha audio file duration check pannu.",normal,quiet_room,dataset/audio/commands/CMD_009.wav,pending_audio_verification
+CMD_010,commands,"Spidy, microphone recording start pannu.","Spidy, microphone recording start pannu.",normal,quiet_room,dataset/audio/commands/CMD_010.wav,pending_audio_verification
+CMD_011,commands,"Spidy, next ten minutes-ku timer set pannu.","Spidy, next ten minutes-ku timer set pannu.",normal,quiet_room,dataset/audio/commands/CMD_011.wav,pending_audio_verification
+CMD_012,commands,"Spidy, XAUUSD-ku innaiku market news check pannu.","Spidy, XAUUSD-ku innaiku market news check pannu.",normal,quiet_room,dataset/audio/commands/CMD_012.wav,pending_audio_verification
+CMD_013,commands,"Spidy, indha PDF-la project requirements find pannu.","Spidy, indha PDF-la project requirements find pannu.",normal,quiet_room,dataset/audio/commands/CMD_013.wav,pending_audio_verification
+CMD_014,commands,"Spidy, laptop battery status sollu.","Spidy, laptop battery status sollu.",normal,quiet_room,dataset/audio/commands/CMD_014.wav,pending_audio_verification
+CMD_015,commands,"Spidy, important files delete panna munnadi en approval kelu.","Spidy, important files delete panna munnadi en approval kelu.",normal,quiet_room,dataset/audio/commands/CMD_015.wav,pending_audio_verification
+NOI_001,noisy_fast,Innaiku naan kaalaila seekirama office-ku kilambi poren.,Innaiku naan kaalaila seekirama office-ku kilambi poren.,fast,quiet_room,dataset/audio/noisy_fast/NOI_001.wav,pending_audio_verification
+NOI_002,noisy_fast,Namma project-la next stage testing mudikkanum.,Namma project-la next stage testing mudikkanum.,fast,quiet_room,dataset/audio/noisy_fast/NOI_002.wav,pending_audio_verification
+NOI_003,noisy_fast,Indha recording-la background fan sound irundhaalum pesuradhu clear-ah irukkanum.,Indha recording-la background fan sound irundhaalum pesuradhu clear-ah irukkanum.,fast,quiet_room,dataset/audio/noisy_fast/NOI_003.wav,pending_audio_verification
+NOI_004,noisy_fast,Tomorrow morning naan meeting-ku time-ku munnadi vandhuduven.,Tomorrow morning naan meeting-ku time-ku munnadi vandhuduven.,fast,quiet_room,dataset/audio/noisy_fast/NOI_004.wav,pending_audio_verification
+NOI_005,noisy_fast,Laptop restart aana piragu application automatic-ah open aaganum.,Laptop restart aana piragu application automatic-ah open aaganum.,fast,quiet_room,dataset/audio/noisy_fast/NOI_005.wav,pending_audio_verification
+NOI_006,noisy_fast,"Naan ippo konjam busy-ah irukken, konja neram kalichu call panren.","Naan ippo konjam busy-ah irukken, konja neram kalichu call panren.",normal,natural_fan_noise,dataset/audio/noisy_fast/NOI_006.wav,pending_audio_verification
+NOI_007,noisy_fast,Indha audio file-a check panni correct folder-la save pannidu.,Indha audio file-a check panni correct folder-la save pannidu.,normal,natural_fan_noise,dataset/audio/noisy_fast/NOI_007.wav,pending_audio_verification
+NOI_008,noisy_fast,Thevai illaadha files-a delete pannaama first backup eduthudu.,Thevai illaadha files-a delete pannaama first backup eduthudu.,normal,natural_fan_noise,dataset/audio/noisy_fast/NOI_008.wav,pending_audio_verification
+NOI_009,noisy_fast,Internet speed kammiya irundhaalum command correct-ah recognise aaganum.,Internet speed kammiya irundhaalum command correct-ah recognise aaganum.,normal,natural_fan_noise,dataset/audio/noisy_fast/NOI_009.wav,pending_audio_verification
+NOI_010,noisy_fast,En laptop-la running applications ellathayum check panni sollu.,En laptop-la running applications ellathayum check panni sollu.,normal,natural_fan_noise,dataset/audio/noisy_fast/NOI_010.wav,pending_audio_verification
+NOI_011,noisy_fast,Innaiku evening six manikku reminder set panni enakku notify pannu.,Innaiku evening six manikku reminder set panni enakku notify pannu.,fast,natural_fan_noise,dataset/audio/noisy_fast/NOI_011.wav,pending_audio_verification
+NOI_012,noisy_fast,Naan pesura Tamil-um English-um mix aanaalum correct-ah understand pannanum.,Naan pesura Tamil-um English-um mix aanaalum correct-ah understand pannanum.,fast,natural_fan_noise,dataset/audio/noisy_fast/NOI_012.wav,pending_audio_verification
+NOI_013,noisy_fast,Voice recording mudinja udane transcript generate panni save pannu.,Voice recording mudinja udane transcript generate panni save pannu.,fast,natural_fan_noise,dataset/audio/noisy_fast/NOI_013.wav,pending_audio_verification
+NOI_014,noisy_fast,Indha system internet illama offline mode-la work aaganum.,Indha system internet illama offline mode-la work aaganum.,fast,natural_fan_noise,dataset/audio/noisy_fast/NOI_014.wav,pending_audio_verification
+NOI_015,noisy_fast,Namma STT benchmark results-a compare panni final model select pannuvom.,Namma STT benchmark results-a compare panni final model select pannuvom.,fast,natural_fan_noise,dataset/audio/noisy_fast/NOI_015.wav,pending_audio_verification

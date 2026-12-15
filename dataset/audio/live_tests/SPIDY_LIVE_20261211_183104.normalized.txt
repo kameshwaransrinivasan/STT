@@ -1,0 +1,1 @@
+My laptop has an NVIDIA RTX 3050 GPU and HGP RAM. I am developing SPIDY using Personal Personal இல்ல Python. SPIDY should understand Tami English and Tanglish. I want to build an accurate personal assistant. AI assistant. When I say open room, the browser should open. When I say remind me tomorrow morning, SPIDY should create a reminder.

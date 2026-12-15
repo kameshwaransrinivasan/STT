@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "raw_text": "Hey, it's by the Open Chrome. I am developing a personal AI assistant using Python. My laptop has NBD RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tamlish command correctly.",
+  "cleaned_text": "Hey, it's by the Open Chrome. I am developing a personal AI assistant using Python. My laptop has NBD RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tamlish command correctly.",
+  "normalized_text": "Hey, it's by the Open Chrome. I am developing a personal AI assistant using Python. My laptop has NBD RTX thirty fifty GPU and AGP RAM. I want SPIDY to understand tamil English and Tamlish command correctly.",
+  "corrections": [
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    }
+  ],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": false,
+  "warnings": []
+}

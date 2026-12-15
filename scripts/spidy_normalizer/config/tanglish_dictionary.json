@@ -1,0 +1,45 @@
+{
+  "version": "0.2.1",
+  "policy": "Only explicit aliases are normalized. No automatic transliteration or broad spelling guesses.",
+  "safe_aliases": [
+    {
+      "id": "alias_spidey_brand",
+      "pattern": "\\bspidey\\b",
+      "replacement": "SPIDY",
+      "reason": "Project uses SPIDY as its official brand spelling"
+    },
+    {
+      "id": "alias_spidy_brand",
+      "pattern": "\\bspidy\\b",
+      "replacement": "SPIDY",
+      "reason": "Project uses SPIDY as its official brand spelling"
+    },
+    {
+      "id": "alias_thungless",
+      "pattern": "\\bthungless\\b",
+      "replacement": "Tanglish",
+      "reason": "Observed ASR spelling for Tanglish",
+      "review_required": true
+    },
+    {
+      "id": "alias_tanglish_case",
+      "pattern": "\\btanglish\\b",
+      "replacement": "Tanglish",
+      "reason": "Canonical language label"
+    },
+    {
+      "id": "alias_tumglish",
+      "pattern": "\\btumglish\\b",
+      "replacement": "Tanglish",
+      "reason": "Observed ASR spelling variation for Tanglish.",
+      "review_required": true
+    },
+    {
+      "id": "alias_tumblish",
+      "pattern": "\\btumblish\\b",
+      "replacement": "Tanglish",
+      "reason": "Observed live-test ASR spelling variation for Tanglish.",
+      "review_required": true
+    }
+  ]
+}

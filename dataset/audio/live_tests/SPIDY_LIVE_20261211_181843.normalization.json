@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.2.1",
+  "raw_text": "Hey Spidey open Chrome. I am developing a personal A assistant using Python. My laptop has NVIDIA RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tanglish commands correctly. When I open when I say open room, Spidey should understand the command and open the browser.",
+  "cleaned_text": "Hey Spidey open Chrome. I am developing a personal A assistant using Python. My laptop has NVIDIA RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tanglish commands correctly. When I open when I say open room, Spidey should understand the command and open the browser.",
+  "normalized_text": "Hey SPIDY open Chrome. I am developing a personal A assistant using Python. My laptop has NVIDIA RTX 3050 GPU and 8 GB RAM. I want SPIDY to understand tamil English and Tanglish commands correctly. When I open when I say open room, SPIDY should understand the command and open the browser.",
+  "corrections": [
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    },
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    },
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    },
+    {
+      "original": "RTX thirty fifty GPU",
+      "replacement": "RTX 3050 GPU",
+      "rule_id": "ctx_rtx_thirty_fifty_gpu",
+      "rule_type": "context_aware_correction",
+      "reason": "Spoken GPU model number normalized only when followed by GPU.",
+      "review_required": true
+    },
+    {
+      "original": "GPU and AGP RAM",
+      "replacement": "GPU and 8 GB RAM",
+      "rule_id": "ctx_gpu_and_agp_ram_hardware",
+      "rule_type": "context_aware_correction",
+      "reason": "Observed ASR confusion in a laptop specification phrase; confirm against the spoken reference.",
+      "review_required": true
+    }
+  ],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": true,
+  "warnings": []
+}

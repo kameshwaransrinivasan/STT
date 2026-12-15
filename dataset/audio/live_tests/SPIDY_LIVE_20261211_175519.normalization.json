@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1.0",
+  "raw_text": "Hey Spidey OpenCrome. I am developing a personal A assistant using Python. My laptop has NVDR RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tongglish command correctly.",
+  "cleaned_text": "Hey Spidey OpenCrome. I am developing a personal A assistant using Python. My laptop has NVDR RTX thirty fifty GPU and AGP RAM. I want Spidey to understand tamil English and Tongglish command correctly.",
+  "normalized_text": "Hey SPIDY OpenCrome. I am developing a personal A assistant using Python. My laptop has NVDR RTX thirty fifty GPU and AGP RAM. I want SPIDY to understand tamil English and Tongglish command correctly.",
+  "corrections": [
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    },
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    }
+  ],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": false,
+  "warnings": []
+}

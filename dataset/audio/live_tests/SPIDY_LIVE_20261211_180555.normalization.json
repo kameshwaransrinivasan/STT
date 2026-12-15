@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.2.0",
+  "raw_text": "Hey Spidey Open Chrome. I am developing a personal air assistant using Python. My laptop has NVDR RTX thirty fifty and AGP RAM. I want Spidey to understand tamil, English and Tumblish commands. Correctly. When I say Open Chrome, Spidey should understand the command and open the browser.",
+  "cleaned_text": "Hey Spidey Open Chrome. I am developing a personal air assistant using Python. My laptop has NVDR RTX thirty fifty and AGP RAM. I want Spidey to understand tamil, English and Tumblish commands. Correctly. When I say Open Chrome, Spidey should understand the command and open the browser.",
+  "normalized_text": "Hey SPIDY Open Chrome. I am developing a personal air assistant using Python. My laptop has NVDR RTX thirty fifty and AGP RAM. I want SPIDY to understand tamil, English and Tumblish commands. Correctly. When I say Open Chrome, SPIDY should understand the command and open the browser.",
+  "corrections": [
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    },
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    },
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    }
+  ],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": false,
+  "warnings": []
+}

@@ -1,0 +1,1 @@
+Hey SPIDY Open Chrome. I am developing a personal AI assistant using Python. My laptop has NVDA RTX 3050 GPU and height GPM. I want SPIDY to understand tamil English and Tungglish camera correctly. When I say open Chrome, SPIDY should understand the command and open the browser. Hey SPIDY, open open பண்ற Chroma.

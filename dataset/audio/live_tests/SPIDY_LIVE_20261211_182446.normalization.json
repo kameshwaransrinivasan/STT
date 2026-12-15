@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.2.1",
+  "raw_text": "வணக்கம் my name is காமேஸ்வரன் நான் artificial intelligence and data science படிக்கிறேன். நான் spy-ன்னு ஒரு personal ASN develop பண்ணிட்டு இருக்கேன். என் assistant தமிழ் english and english commands understand பண்ணணும் for example நான் open command-ன்னு சொன்னா browser open ஆகணும் நான் remind me tomorrow morning-ன்னு சொன்னா remember reminder create ஆகணும் smiley should understand my command correctly and response quickly my main goal is to build a accurate and lightweight voice assistant that run local on my laptop runs locally on my laptop",
+  "cleaned_text": "வணக்கம் my name is காமேஸ்வரன் நான் artificial intelligence and data science படிக்கிறேன். நான் spy-ன்னு ஒரு personal ASN develop பண்ணிட்டு இருக்கேன். என் assistant தமிழ் english and english commands understand பண்ணணும் for example நான் open command-ன்னு சொன்னா browser open ஆகணும் நான் remind me tomorrow morning-ன்னு சொன்னா remember reminder create ஆகணும் smiley should understand my command correctly and response quickly my main goal is to build a accurate and lightweight voice assistant that run local on my laptop runs locally on my laptop",
+  "normalized_text": "வணக்கம் my name is காமேஸ்வரன் நான் Artificial Intelligence and Data Science படிக்கிறேன். நான் spy-ன்னு ஒரு personal ASN develop பண்ணிட்டு இருக்கேன். என் assistant தமிழ் english and english commands understand பண்ணணும் for example நான் open command-ன்னு சொன்னா browser open ஆகணும் நான் remind me tomorrow morning-ன்னு சொன்னா remember reminder create ஆகணும் smiley should understand my command correctly and response quickly my main goal is to build a accurate and lightweight voice assistant that run local on my laptop runs locally on my laptop",
+  "corrections": [
+    {
+      "original": "artificial intelligence",
+      "replacement": "Artificial Intelligence",
+      "rule_id": "term_artificial_intelligence",
+      "rule_type": "custom_vocabulary",
+      "reason": "Technical phrase casing",
+      "review_required": false
+    },
+    {
+      "original": "data science",
+      "replacement": "Data Science",
+      "rule_id": "term_data_science",
+      "rule_type": "custom_vocabulary",
+      "reason": "Technical phrase casing",
+      "review_required": false
+    }
+  ],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": false,
+  "warnings": []
+}

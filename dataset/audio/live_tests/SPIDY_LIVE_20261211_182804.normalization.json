@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.2.1",
+  "raw_text": "Spidey",
+  "cleaned_text": "Spidey",
+  "normalized_text": "SPIDY",
+  "corrections": [
+    {
+      "original": "Spidey",
+      "replacement": "SPIDY",
+      "rule_id": "alias_spidey_brand",
+      "rule_type": "tanglish_alias",
+      "reason": "Project uses SPIDY as its official brand spelling",
+      "review_required": false
+    }
+  ],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": false,
+  "warnings": []
+}

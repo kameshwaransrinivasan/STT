@@ -1,0 +1,65 @@
+{
+  "version": "0.2.1",
+  "canonical_terms": [
+    {
+      "id": "brand_spidy",
+      "pattern": "\\bSPIDY\\b",
+      "replacement": "SPIDY",
+      "reason": "Official assistant brand spelling"
+    },
+    {
+      "id": "term_chrome",
+      "pattern": "\\bchrome\\b",
+      "replacement": "Chrome",
+      "reason": "Product name casing"
+    },
+    {
+      "id": "term_nvidia",
+      "pattern": "\\bnvidia\\b",
+      "replacement": "NVIDIA",
+      "reason": "Company name casing"
+    },
+    {
+      "id": "term_rtx",
+      "pattern": "\\brtx\\b",
+      "replacement": "RTX",
+      "reason": "Hardware term casing"
+    },
+    {
+      "id": "term_gpu",
+      "pattern": "\\bgpu\\b",
+      "replacement": "GPU",
+      "reason": "Hardware acronym casing"
+    },
+    {
+      "id": "term_gb",
+      "pattern": "\\bgb\\b",
+      "replacement": "GB",
+      "reason": "Memory unit casing"
+    },
+    {
+      "id": "term_ram",
+      "pattern": "\\bram\\b",
+      "replacement": "RAM",
+      "reason": "Hardware acronym casing"
+    },
+    {
+      "id": "term_windows",
+      "pattern": "\\bwindows\\b",
+      "replacement": "Windows",
+      "reason": "Operating system name casing"
+    },
+    {
+      "id": "term_artificial_intelligence",
+      "pattern": "\\bartificial intelligence\\b",
+      "replacement": "Artificial Intelligence",
+      "reason": "Technical phrase casing"
+    },
+    {
+      "id": "term_data_science",
+      "pattern": "\\bdata science\\b",
+      "replacement": "Data Science",
+      "reason": "Technical phrase casing"
+    }
+  ]
+}

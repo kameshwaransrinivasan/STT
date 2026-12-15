@@ -1,0 +1,1 @@
+டேய் spy இன்னைக்கு நான் college project-ல ஒரு புதிய future develop பண்ணிட்டு இருக்கேன். முதலில் microphone audio capture பண்ணணும் அப்புறம் அந்த audio-ஐ real time-ல டெக்ஸா convert பண்ணணும் நான் தமிழ்ல பேசினாலும் இங்கிலிஷ்ல பேசினாலும் correct-ஆ recognize பண்ணணும். ஏதாவது words தவறா வந்தா அதை identify பண்ணி accuracy improve பண்ணணும் improve.

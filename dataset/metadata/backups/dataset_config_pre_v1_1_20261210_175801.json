@@ -1,0 +1,37 @@
+{
+    "project": "SPIDY STT",
+    "dataset": "SPIDY_STT_Benchmark_Dataset_v1",
+    "version": "1.0",
+    "total_recordings": 90,
+    "dataset_purpose": "STT benchmarking",
+    "dataset_split": "benchmark_test_only",
+    "training_allowed": false,
+    "fine_tuning_authorized": false,
+    "categories": [
+        {
+            "category": "tamil",
+            "description": "Conversational Tamil",
+            "planned_recordings": 20
+        },
+        {
+            "category": "tanglish",
+            "description": "Tamil-English code-switching",
+            "planned_recordings": 25
+        },
+        {
+            "category": "english",
+            "description": "English conversations",
+            "planned_recordings": 15
+        },
+        {
+            "category": "commands",
+            "description": "SPIDY commands",
+            "planned_recordings": 15
+        },
+        {
+            "category": "noisy_fast",
+            "description": "Fast speech and noisy conditions",
+            "planned_recordings": 15
+        }
+    ]
+}

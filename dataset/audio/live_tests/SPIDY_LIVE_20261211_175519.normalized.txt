@@ -1,0 +1,1 @@
+Hey SPIDY OpenCrome. I am developing a personal A assistant using Python. My laptop has NVDR RTX thirty fifty GPU and AGP RAM. I want SPIDY to understand tamil English and Tongglish command correctly.

@@ -1,0 +1,93 @@
+{
+  "version": "0.2.1",
+  "confidence": {
+    "confirmation_threshold": 0.65,
+    "note": "Threshold is a policy placeholder. No confidence is supplied unless the ASR integration exposes a meaningful calibrated score."
+  },
+  "phrase_rules": [
+    {
+      "id": "ctx_spide_assistant_greeting",
+      "pattern": "\\bhey\\s*,?\\s*spide\\b",
+      "replacement": "Hey, SPIDY",
+      "reason": "In this project test phrase, 'Hey Spide' addresses the SPIDY assistant",
+      "review_required": false
+    },
+    {
+      "id": "ctx_spy_assistant_greeting",
+      "pattern": "\\bhey\\s*,?\\s*spy\\b",
+      "replacement": "Hey, SPIDY",
+      "reason": "Only after 'Hey', treat 'spy' as the configured assistant name alias",
+      "review_required": false
+    },
+    {
+      "id": "ctx_reminder_remainder_set",
+      "pattern": "\\bremainder(?=\\s+set\\b)",
+      "replacement": "reminder",
+      "reason": "'remainder set' is a configured ASR confusion in reminder-command context",
+      "review_required": true
+    },
+    {
+      "id": "ctx_reminding_tomorrow",
+      "pattern": "\\breminding\\s+(tomorrow morning)\\b",
+      "replacement": "remind me \\1",
+      "reason": "Configured phrase-level correction for a reminder request; verify against original speech",
+      "review_required": true
+    },
+    {
+      "id": "ctx_open_crome_fused_command",
+      "pattern": "\\bOpenCrome\\b",
+      "replacement": "Open Chrome",
+      "reason": "Observed fused ASR output in the explicit 'open Chrome' command context.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_npda_rtx_hardware",
+      "pattern": "\\bNPDA\\s+RTX\\b",
+      "replacement": "NVIDIA RTX",
+      "reason": "Observed ASR confusion for NVIDIA RTX in a laptop hardware context.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_rtx_thirty_fifty_gpu",
+      "pattern": "\\bRTX\\s+thirty\\s+fifty\\s+GPU\\b",
+      "replacement": "RTX 3050 GPU",
+      "reason": "Spoken GPU model number normalized only when followed by GPU.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_gpu_and_agp_ram_hardware",
+      "pattern": "\\bGPU\\s+and\\s+AGP\\s+RAM\\b",
+      "replacement": "GPU and 8 GB RAM",
+      "reason": "Observed ASR confusion in a laptop specification phrase; confirm against the spoken reference.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_nvdr_npda_rtx_hardware",
+      "pattern": "\\b(?:NVDR|NPDA)\\s+RTX\\b",
+      "replacement": "NVIDIA RTX",
+      "reason": "Observed live-test ASR variants for NVIDIA RTX in a hardware context.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_rtx_thirty_fifty_model",
+      "pattern": "\\bRTX\\s+thirty\\s+fifty\\b",
+      "replacement": "RTX 3050",
+      "reason": "Spoken model-number phrase following RTX; verify against the spoken reference.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_nvidia_rtx3050_agp_ram",
+      "pattern": "\\bNVIDIA\\s+RTX\\s+3050\\s+and\\s+AGP\\s+RAM\\b",
+      "replacement": "NVIDIA RTX 3050 and 8 GB RAM",
+      "reason": "Observed laptop-specification phrase; proposed RAM value must be checked against the spoken reference.",
+      "review_required": true
+    },
+    {
+      "id": "ctx_personal_air_assistant",
+      "pattern": "\\bpersonal\\s+air\\s+assistant\\b",
+      "replacement": "personal AI assistant",
+      "reason": "Observed ASR confusion in the specific phrase 'personal AI assistant'.",
+      "review_required": true
+    }
+  ]
+}

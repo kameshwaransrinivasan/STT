@@ -1,0 +1,1 @@
+Hey Spidey Open Chrome. I am developing a personal air assistant using Python. My laptop has NVDR RTX thirty fifty and AGP RAM. I want Spidey to understand tamil, English and Tumblish commands. Correctly. When I say Open Chrome, Spidey should understand the command and open the browser.

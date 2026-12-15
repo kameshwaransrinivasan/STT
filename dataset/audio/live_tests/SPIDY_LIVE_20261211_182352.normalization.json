@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.2.1",
+  "raw_text": "",
+  "cleaned_text": "",
+  "normalized_text": "",
+  "corrections": [],
+  "asr_confidence": null,
+  "confidence_status": "not_provided_by_asr",
+  "requires_confirmation": false,
+  "warnings": []
+}
